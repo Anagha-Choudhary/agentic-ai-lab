@@ -1,0 +1,9 @@
+2026-04-07 23:16:39,472 - AFC is enabled with max remote calls: 10.
+2026-04-07 23:16:49,695 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-07 23:16:49,697 - Query: weather in mumbai | Tool: weather | Result: Weather in Mumbai: Hot and humid, 33�C
+2026-04-07 23:17:02,409 - AFC is enabled with max remote calls: 10.
+2026-04-07 23:17:04,954 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-07 23:17:04,956 - Query: calculate 4+ 5 | Tool: calculator | Result: 4+5 = 9
+2026-04-07 23:17:23,117 - AFC is enabled with max remote calls: 10.
+2026-04-07 23:17:26,719 - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent "HTTP/1.1 200 OK"
+2026-04-07 23:17:26,720 - Query: summarize It looks like your script is crashing because the API call fails, and since the script exits immediately, it never reaches the part where it writes to the log or prints the output. | Tool: summarizer | Result: It looks like your script is crashing because the ...
